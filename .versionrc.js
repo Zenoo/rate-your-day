@@ -4,10 +4,7 @@ module.exports = {
       filename: 'package.json',
     },
     {
-      filename: 'package-lock.json',
-    },
-    {
-      filename: 'src/components/Version.jsx',
+      filename: 'src/components/Version.tsx',
       updater: {
         readVersion: (contents) => contents.match(/{'v([^']+)'}/)[1],
         writeVersion: (contents, version) => contents.replace(/{'v[^']+'}/, `{'v${version}'}`),

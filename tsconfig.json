@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "types": ["node", "vite/client"],
+    "paths": {
+      "blocks": ["./src/blocks"],
+      "blocks/*": ["./src/blocks/*"],
+      "components/*": ["./src/components/*"],
+      "demos/*": ["./src/demos/*"],
+      "docs": ["./src/docs"],
+      "docs/*": ["./src/docs/*"],
+      "layouts/*": ["./src/layouts/*"],
+      "svg/*": ["./src/svg/*"],
+      "theme": ["./src/theme"],
+      "theme/*": ["./src/theme/*"],
+      "views": ["./src/views"],
+      "views/*": ["./src/views/*"]
+    }
+  },
+  "include": ["src", "vite.config.mts"]
+}

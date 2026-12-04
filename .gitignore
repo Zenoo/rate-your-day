@@ -16,7 +16,7 @@
 **/.cache
 gatsbyjs/public
 
-# react-scripts production
+# production build
 **/build
 
 # misc
