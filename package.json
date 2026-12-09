@@ -39,7 +39,7 @@
     "typed.js": "^2.0.12",
     "web-vitals": "^2.1.4",
     "yet-another-react-lightbox": "^3.30.0",
-    "yup": "^0.32.11"
+    "yup": "^1.7.1"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.0",
